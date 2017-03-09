@@ -6,4 +6,4 @@
 
 ### Protocols
 
-* [[Adding New Strain Data]]
+* [[Adding New Wild Isolate Sequencing Data]]
