@@ -31,3 +31,70 @@ Logging in places you in your home directory. You can install software in your h
 Your home directory has a quota of 80 Gb. [More information on quotas, storage, etc.](http://www.it.northwestern.edu/research/user-services/quest/file-systems.html).
 
 More information is provided below to help install and use software.
+
+### Projects
+
+Quest is broadly organized into projects. Projects have associated with them storage, nodes, and users.
+
+The Andersen lab has access to two projects.
+
+__b1042__ - The 'Genomics' Project has 155 Tb of space and 100 nodes associated with it. This space is shared with other labs and is designed for temporary use only (covered in greater detail in the Nextflow Section). The space is available at `/projects/b1042/AndersenLab/`. By default, files are deleted after 30 days.
+
+__b1059__ - The Andersen Lab Project. __b1059__ does not have any nodes associated with it, but it does have 10 Tb of storage. b1059 storage is located at: `/projects/b1059/`.
+
+The overall directory structure of `/projects/b1059/` is as follows:
+
+* __data__ - fastqs, bams, and other data.
+* __software__ - Centrally used software can be stored here.
+* __projects__ - Individual projects that have a definitive endpoint.
+* __workflows__ - Workflows used in ongoing projects. For example, Wild Isolate, RIL, and NIL sequencing.
+* __analysis__ - Output from workflows run on _ongoing projects_.
+
+The Andersen lab has a number of 'ongoing' sequencing projects. For example, we are continually sequencing wild-isolates, RILs, and NILs. For these projects, we use the workflows folder, and the output from those goes to the analysis folder.
+
+More information on the structure of these folders is below.
+
+#### data
+
+#### software
+
+Software should be organized by name into indvidual folders.
+
+#### workflows
+
+#### analysis
+
+Workflows generate the following outputs:
+
+1. __wi-nf --> /WI-<todays date>__ - When the wild isolate pipeline is run, results are organized into a folder with the days date.
+2. __wi-concordance --> /WI-concordance__ - 
+
+## b1059 Structure
+
+## Installing and using software
+
+### Using `module`
+
+Quest comes with a command called `module` that allows you to load software for use. The following commands can be used to see/load software.
+
+* `module avail` - List available software.
+* `module load software/version` - Load a software package (e.g. `module load R/3.3.1`).
+
+### Using linuxbrew
+
+Linuxbrew is a fork of Homebrew - which is a package manager for MacOSX. Linuxbrew should be installed in your home directory using the following command:
+
+A lot of the software you use can be installed using a `bottle` format. 
+
+
+The Andersen Lab has access to the 'Genomics' project
+
+### Starting interactive jobs
+
+```
+msub -I -A b1042
+```
+
+#### Using Screen
+
+<kbd>Ctrl</kbd> + <kbd>A</kbd>
