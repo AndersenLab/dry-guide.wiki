@@ -1,0 +1,1 @@
+[Nextflow](nextflow.io) is the pipeline manager the Andersen lab uses to manage and submit jobs to Quest.
