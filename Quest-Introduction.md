@@ -66,7 +66,7 @@ Software should be organized by name into indvidual folders.
 
 Workflows generate the following outputs:
 
-1. __wi-nf --> /WI-<todays date>__ - When the wild isolate pipeline is run, results are organized into a folder with the days date.
+1. __wi-nf --> /WI-20XX-XX-XX__ - When the wild isolate pipeline is run, results are organized into a folder with the days date.
 2. __wi-concordance --> /WI-concordance__ - 
 
 ## b1059 Structure
