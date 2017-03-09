@@ -6,4 +6,5 @@
 
 ### Protocols
 
-* [[Adding New Wild Isolate Sequencing Data]]
+* [[Adding Wild Isolate Sequencing Data]]
+* [[Adding RIL/NIL Isolate Sequencing Data]]
