@@ -1,3 +1,3 @@
-Welcome to the Andersen-Lab-Computing wiki!
+### Getting Started
 
-[[Using Quest]]
+* [[Using Quest]]
