@@ -3,6 +3,7 @@
 ### Using Quest
 
 * [[Introduction|Quest Introduction]]
+* [[b1059 Structure]] - How data is organized on the Andersen Lab project space.
 
 ### Protocols
 
