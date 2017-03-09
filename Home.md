@@ -1,3 +1,9 @@
 ### Getting Started
 
-* [[Using Quest]]
+### Using Quest
+
+* [[Getting Started with Quest]]
+
+### Protocols
+
+* [[Adding New Strain Data]]
