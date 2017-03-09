@@ -2,7 +2,7 @@
 
 ### Using Quest
 
-* [[Getting Started with Quest]]
+* [[Introduction|Quest Introduction]]
 
 ### Protocols
 
