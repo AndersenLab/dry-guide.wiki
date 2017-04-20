@@ -22,7 +22,7 @@ __4. Mount our labs quest project folder (`b1059`) to the `b1059` folder you cre
 sshfs <NETID>@quest.it.northwestern.edu:/projects/b1059/ ~/Documents/b1059 -ovolname=b1059
 ```
 
-To mount alignments of istoyeps at this location:
+__To mount alignments of isotypes at this location:__
 
 ```
 sshfs <NETID>@quest.it.northwestern.edu:/projects/b1059/data/alignments/WI/isotype ~/Documents/b1059 -ovolname=b1059
