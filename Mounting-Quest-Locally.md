@@ -16,7 +16,7 @@ __3. Create a folder in your documents called `b1059`__
 mkdir ~/b1059
 ```
 
-__4. Mount b1059 to this folder__
+__4. Mount our labs quest project folder (`b1059`) to the `b1059` folder you created locally__
 
 ```
 sshfs <NETID>@quest.it.northwestern.edu:/projects/b1059/ ~/Documents/b1059 -ovolname=b1059
