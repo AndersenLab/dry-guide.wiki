@@ -3,7 +3,7 @@
 ### Using Quest
 
 * [[Introduction|Quest Introduction]]
-* [[Mounting Quest Drive Locally]]
+* [[Mounting Quest Locallyy]]
 * [[Setup Nextflow]]
 * [[b1059 Structure]] - How data is organized on the Andersen Lab project space.
 
